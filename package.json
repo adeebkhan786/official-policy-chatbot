@@ -1,0 +1,18 @@
+{
+  "name": "company-chatbot",
+  "version": "1.0.0",
+  "description": "This is a chatbot for company-related queries.",
+  "main": "rag.js",
+  "type": "module",
+  "scripts": {
+    "start": "node rag.js"
+  },
+  "author": "Adeeb Khan",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/community": "^0.3.57",
+    "@langchain/core": "^0.3.78",
+    "langchain": "^0.0.208",
+    "pdf-parse": "^1.1.1"
+  }
+}
